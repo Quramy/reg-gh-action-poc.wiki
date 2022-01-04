@@ -1,0 +1,1 @@
+{"failedItems":["sample.png"],"newItems":[],"deletedItems":[],"passedItems":[],"expectedItems":["sample.png"],"actualItems":["sample.png"],"diffItems":["sample.png"],"actualDir":"./__actual__","expectedDir":"./snapshots","diffDir":"./__diff__"}
